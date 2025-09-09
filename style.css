@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, #153677, #4e085f);
+    padding: 10px;
+}
+
+.to-doapp {
+    width: 100%;
+    max-width: 840px;
+    background: #fff;
+    margin: 50px auto 20px;
+    padding: 30px 40px 60px;
+    border-radius: 10px;
+}
+
+.to-doapp h2 {
+    display: flex;
+    color: #002765;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+
+.to-doapp h2 img {
+    width: 30px;
+    margin-left: 10px;
+
+}
+
+.row-one {
+    background: #edeef0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-left: 20px;
+    border-radius: 30px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+
+}
+
+.row-one button {
+    padding: 15px 40px;
+    border-radius: 30px;
+    background: #ff5945;
+    color: #fff;
+    font-size: 13px;
+    border: none;
+}
+
+ul li {
+  list-style: none;
+  padding: 12px 8px 12px 50px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-image: url(images/unchecked\ box.png);
+    background-size: cover;
+    background-position: center;
+    left: 12px;
+    top: 4px;
+
+
+}
+
+ul li.checked {
+    text-decoration: line-through;
+    color: #555
+}
+ul li.checked::before {
+    background-image: url(images/checkmark.png);
+}
+
+ul li span {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    top: 5px;
+    right: 0;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+
+}
+
+ul li span:hover {
+    background: #edeef0;
+}
